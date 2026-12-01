@@ -1,12 +1,10 @@
 # Hey there, Kamen here!
-... but my friends call me Kamen Cho!
+My friends call me Kamen Cho!
 
 ### EMC, Electronics & Telecommunications Engineer
 
-📍 Bulgaria | 🏢 Comet Electronics Ltd.
-
-Passionate about electronics, semiconductor technologies,
-embedded systems and the intersection of engineering and AI.
+Passionate about electronics, semiconductor technologies, 
+embedded systems and the integration of artificial intelligence into engineering workflows.
 
 ### 🔧 Expertise
 
