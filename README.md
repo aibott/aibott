@@ -1,5 +1,5 @@
 # Hey there, Kamen here!
-My friends call me Kamen Cho!
+My friends call me Kamen Cho (Каменчо)!
 
 ### EMC, Electronics & Telecommunications Engineer
 
